@@ -1,2 +1,2 @@
-# CF9
-This is the main CF9 Java Repository
+# cf9-java-projects
+CF9 Java Projects 
